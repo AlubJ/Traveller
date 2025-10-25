@@ -158,8 +158,8 @@ void lateInit() {
 }
 
 void earlyInit() {
-  // openConsole();
-  MH_Initialize();
+  openConsole();
+  //MH_Initialize();
 
   loadedMods = loadDllFiles();
   loadedMods["Core"] = std::make_shared<CoreMod>();
@@ -206,6 +206,6 @@ std::shared_ptr<Mod> getModByName(const std::string &name) {
 std::map<std::string, std::shared_ptr<Mod>> getMods() {
    return loadedMods;
 }
-} // namespace ScriptingLibrary
+} // namespace Traveller
 
 TRAVELLER_API_REGISTRY() { lua.set_function("log", Traveller::log); }

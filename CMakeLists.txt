@@ -18,4 +18,5 @@ add_subdirectory("ThirdParty")
 
 add_subdirectory("Core")
 add_subdirectory("ExampleMod")
+add_subdirectory("ShaderHookMod")
 add_subdirectory("CheatMenu")
